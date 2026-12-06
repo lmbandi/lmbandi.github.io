@@ -8,7 +8,7 @@ about:
   image-width: 22em
   links:
     - text: Email
-      href: mailto:lbandi@torontomu.ca
+      href: mailto:laurambandi@gmail.com
     - text: CV
       href: https://docs.google.com/document/d/1RNGMwu4li0EwmBQiEZKClI6UPplcm0rod36FYvKA_eU/edit?usp=sharing
       target: _blank
@@ -17,27 +17,25 @@ about:
       target: _blank
 ---
 
-Hi there! I'm a PhD student in Psychological Science at Toronto Metropolitan University (TMU) studying under the supervision of Dr. Alyssa Counsell in the Psychology And Statistics Education Research (PASER) Lab.
+Hi there!
 
 **Research Interests**
 
-- **Statistical Literacy in Society**
-
-  Examining how statistical literacy shapes understanding of information in politics, health, finance, and media
-
-  Developing a modern, psychometrically sound tool to assess statistical literacy in the general population
-
 - **Psychometrics and Scale Development**
 
-  Applying item response theory and other psychometric techniques to develop and validate measurement tools
+  Investigating item- and factor-level approaches (e.g., item response theory, factor analysis) to better develop psychometrically sound short-form measures that balance measurement precision with participant burden
 
-- **Teaching and Learning in Statistics and Research Methods Courses**
+<!-- -->
 
-  Investigating students’ self-efficacy, anxiety, and attitudes toward statistics
+- **Measurement Invariance and Data Quality**
 
-  Studying how learners across disciplines and degree levels engage with statistics concepts and software
+  Examining how alternative scale formats, missing data, and population differences impact measurement comparability and differential item functioning (DIF) across longitudinal and diverse real-world settings
 
-  Evaluating instructional strategies to improve outcomes in statistics and research methods courses
+- **Statistical Literacy and Accessible Quantitative Methods**
+
+  Promoting statistical literacy across degree levels and disciplines by developing practical analytical tools and educational resources that make complex statistical and psychometric techniques more accessible
+
+  Studying how learners and applied researchers engage with statistical concepts and software to improve quantitative training outcomes
 
 - **Advanced Statistical Methods in Educational Psychology Research**
 
