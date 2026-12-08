@@ -25,18 +25,16 @@ Hi there!
 
   Investigating item- and factor-level approaches (e.g., item response theory, factor analysis) to better develop psychometrically sound short-form measures that balance measurement precision with participant burden
 
-<!-- -->
-
 - **Measurement Invariance and Data Quality**
 
   Examining how alternative scale formats, missing data, and population differences impact measurement comparability and differential item functioning (DIF) across longitudinal and diverse real-world settings
 
 - **Statistical Literacy and Accessible Quantitative Methods**
 
-  Promoting statistical literacy across degree levels and disciplines by developing practical analytical tools and educational resources that make complex statistical and psychometric techniques more accessible
+  Advancing statistical literacy across degree levels and disciplines by developing practical analytical tools and educational resources that make complex statistical and psychometric techniques more accessible
 
   Studying how learners and applied researchers engage with statistical concepts and software to improve quantitative training outcomes
 
 - **Advanced Statistical Methods in Educational Psychology Research**
 
-  Advancing the use of advanced statistical methods to better understand the effects of educational interventions
+  Promoting the use of advanced statistical methods to better understand the effects of educational interventions
