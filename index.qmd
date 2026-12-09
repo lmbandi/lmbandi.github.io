@@ -10,7 +10,7 @@ about:
     - text: Email
       href: mailto:laurambandi@gmail.com
     - text: CV
-      href: https://docs.google.com/document/d/1RNGMwu4li0EwmBQiEZKClI6UPplcm0rod36FYvKA_eU/edit?usp=sharing
+      href: https://docs.google.com/document/d/1ytyD8Od0-wbx4gA8fWKtxb89q9JcgHBZ/edit?usp=sharing&ouid=103889495093539549237&rtpof=true&sd=true
       target: _blank
     - text: LinkedIn
       href: https://www.linkedin.com/in/laurambandi/
